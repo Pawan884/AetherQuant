@@ -1,0 +1,12 @@
+# AetherQuant Build 02
+Run `powershell -ExecutionPolicy Bypass -File .\start.ps1` from this directory. Open http://127.0.0.1:8000. Stop any previous server on port 8000 first. Optional: copy .env.example to .env and configure Groq credentials locally. Never share credentials.
+Core engines preserved from Build 01. New navigation, historical asset charts and risk metrics, gold/silver futures, crypto, forex, local watchlist, calculators, educational guide, manual card comparison and optional general AI. No verified live card catalog, AI tools, authentication, portfolio, alerts, news, forecasting or backtesting yet. External data/search and AI require local verification. VAR confidence intervals unavailable. Four original unit tests passed; Python and JS syntax checked; local HTTP routes smoke tested. Browser interactions not independently tested.
+
+Build 04: separate public editorial-style homepage at /, existing analytics at /workspace, BBC Business RSS headlines and MFAPI scheme-code NAV lookup. External feeds require local verification. /api/assistant supports explicitly selected graph/ripple tools; natural-language routing and frontend integration are not implemented. OTP, email alerts, persistent portfolios, verified card catalog and admin remain pending.
+
+Build 05 adds /tools: technical indicators and a local SQLite holdings ledger. Local single-user only; do not expose publicly.
+
+Build 06: /advisor provides stateless INR affordability and financing calculations; /ai provides Groq structured routing to market, graph, ripple and advisor tools. Configure .env using .env.example. AI sends entered messages to Groq; do not enter sensitive identifiers. No automatic bank integration. Local holdings remain single-user; do not publicly deploy. OTP, email alerts, verified card catalog and protected administration are not implemented. External AI and browser tests remain pending.
+
+## Build 12
+ARIMA forecasting, AI forecast/fundamentals tools, optional Finnhub quote and metrics endpoints, Brevo HTTPS email delivery, Render demo configuration. Copy .env.example to .env and set only your own credentials. Brevo requires a verified sender. Finnhub coverage and display rights vary. Render free filesystem is ephemeral: SQLite profiles and sessions are NOT durable; do not use real personal data or deploy as production. PostgreSQL migration, streaming quotes, advanced ML, verified offers and browser/API tests remain pending. Background alerts stop when host sleeps.
